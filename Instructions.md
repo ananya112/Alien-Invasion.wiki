@@ -1,0 +1,3 @@
+<h1>Instructions</h1>
+<p>You will be given 5 minutes to decode a central message presented by deciphering unique characters and assigning them to their respective Latin alphabet letters. Failure to complete this task within the allotted time will result in the usage of nuclear power against the unknown threat of this alien force.</p>
+<p>11  phrases have been gathered and will be presented to you along with 5 pre-decoded characters. The foreign characters will be listed in the sidebar decoding progress paper.</p>
