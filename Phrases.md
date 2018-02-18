@@ -9,3 +9,6 @@ Bring your leader.
 Keep neutrality.
 We want to know Earth.
 Join with cooperation.
+
+
+We are here to study the existence of your inferior race. We come from a neighboring galaxy and intend to fulfill peaceful relations.
