@@ -5,7 +5,7 @@ We are an alien species.
 I am the leader.
 Do not be afraid.
 We come in peace.
-Bring your leader.
+Bring us your leader.
 Keep neutrality.
 We want to know Earth.
 Join with cooperation.
